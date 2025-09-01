@@ -1,0 +1,8 @@
+chroma/
+__pycache__/
+data/
+app copy*.py
+.streamlit/secrets.toml
+t.py
+rag_store*copy*.py
+app copy.py
